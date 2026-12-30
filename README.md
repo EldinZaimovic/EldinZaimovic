@@ -46,6 +46,7 @@ I’m Eldin, a full-stack developer and product builder. I’ve spent over a dec
 
 <!-- posts:start -->
 
+- [Shipping a Production React Native App with Expo — Lessons from Bazarium](https://eldin.space/blog/shipping-with-expo/)
 - [From an Idea to the App Store — Building Bazarium](https://eldin.space/blog/building-bazarium/)
 - [Seven years, 88 stars and a new home](https://eldin.space/blog/seven-years/)
 
